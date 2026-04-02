@@ -1,0 +1,11 @@
+data/
+output/
+report/
+venv/
+AI_600_PA3.pdf
+cmnist.zip
+DL-PA3.pdf
+test_biased.pt
+test_unbiased.pt
+train_biased.pt
+__MACOSX
